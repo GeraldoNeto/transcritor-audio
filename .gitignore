@@ -1,0 +1,14 @@
+# ── Ambientes virtuais (recriáveis com pip install) ──────────────
+.venv_audio/
+.venv/
+venv/
+env/
+
+# ── Python ────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ── Sistema ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
